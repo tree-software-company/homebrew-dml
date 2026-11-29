@@ -1,8 +1,8 @@
 class Dml < Formula
   desc "Custom DSL for data definition like JSON, with Kotlin & ANTLR"
   homepage "https://github.com/tree-software-company/DML"
-  url "https://github.com/tree-software-company/DML/releases/download/0.9.0/DML-all.jar"
-  sha256 "e5f87380c03b5fb705a1b6357802a3a8f9b1273aed2e1346dd1332215cf3b677"
+  url "https://github.com/tree-software-company/DML/releases/download/0.9.1/DML-all.jar"
+  sha256 "a75cd629d607a12e440b75f9e42bee8afff7232d1af4612a7ed7c4f76a65b83c"
   license "Apache-2.0"
 
   depends_on "openjdk@17"
